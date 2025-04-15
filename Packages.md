@@ -118,7 +118,6 @@ Do not edit it manually.
 | exiftool.vm | A tool for reeding and writing file metadata |
 | file.vm | A Windows port of the Linux `file` utility for checking header magics |
 | floss.vm | FLOSS uses advanced static analysis techniques to automatically deobfuscate strings from malware binaries. You can use it just like strings.exe to enhance basic static analysis of unknown binaries. |
-| goresym.vm | Go symbol recovery tool |
 | hasher.vm | Hash all the things |
 | hashmyfiles.vm | HashMyFiles is small utility that allows you to calculate the MD5 and SHA1 hashes of one or more files in your system. You can easily copy the MD5/SHA1 hashes list into the clipboard, or save them into text/html/xml file. |
 | magika.vm | Magika is an AI powered file type detection tool that uses deep learning to provide accurate detection. |
@@ -164,6 +163,13 @@ Do not edit it manually.
 | vscmount.vm | Mount all VSCs on a drive letter to a given mount point |
 | wxtcmd.vm | Windows 10 Timeline database parser |
 | yara.vm | The pattern matching swiss knife |
+
+
+## Go
+
+| Package | Description |
+| ------- | ----------- |
+| goresym.vm | Go symbol recovery tool |
 
 
 ## Hex Editors
