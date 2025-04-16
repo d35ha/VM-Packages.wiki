@@ -462,6 +462,7 @@ Do not edit it manually.
 | dotdumper.vm | An automatic unpacker and logger for DotNet Framework targeting files |
 | dotnet-6.vm | Metapackage for .NET6 to ensure all packages use the same version. |
 | dotnet-8.vm | Metapackage for .NET8 to ensure all packages use the same version. |
+| dotnet-9.vm | Metapackage for .NET9 to ensure all packages use the same version. |
 | extreme_dumper.vm | .NET Assembly Dumper from memory of processes. |
 | garbageman.vm | A set of tools designed for .NET heap analysis. |
 | ilspy.vm | The open-source .NET assembly browser and decompiler. |
