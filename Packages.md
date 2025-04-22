@@ -412,6 +412,7 @@ Do not edit it manually.
 | capa.vm | capa detects capabilities in executable files. You run it against a PE file or shellcode and it tells you what it thinks the program can do. |
 | cryptotester.vm | Utility tool for performing cryptanalysis with a focus on ransomware cryptography |
 | cyberchef.vm | The Cyber Swiss Army Knife - a web app for encryption, encoding, compression, data analysis, and more. |
+| keystone.vm | Keystone is a Python library providing a multi-platform, multi-architecture assembler. |
 | map.vm | Handful of small utility type applications useful for analyzing malicious code. |
 | pdbresym.vm | Download PDBs |
 | pma-labs.vm | Binaries for the book Practical Malware Analysis |
