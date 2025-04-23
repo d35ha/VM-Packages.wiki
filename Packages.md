@@ -286,6 +286,7 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
+| asar.vm | asar decompresses .asar archives |
 | autoit-ripper.vm | Extracts compiled AutoIt scripts from PE executables. |
 | pkg-unpacker.vm | Unpacker for pkg applications. |
 | uniextract2.vm | Universal Extractor 2 is an unofficial updated and extended version of the original UniExtract by Jared Breland. |
