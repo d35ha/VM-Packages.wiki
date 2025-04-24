@@ -337,7 +337,7 @@ Do not edit it manually.
 | tor-browser.vm | The Tor software protects you by bouncing your communications around a distributed network of relays run by volunteers all around the world. |
 | vcbuildtools.vm | Metapackage that requires the dependencies visualstudio2017buildtools and visualstudio2017-workload-vctools |
 | vcredist140.vm | Metapackage for Python 3 to ensure all packages use the same Python version. |
-| visualstudio.vm | IDE. |
+| visualstudio.vm | Visual Studio is an IDE, installed with useful components and workloads. |
 | vscode.extension.jupyter.vm | Jupyter notebook support, interactive programming and computing that supports Intellisense, debugging and more. |
 | vscode.extension.python.vm | Python language support with extension access points for IntelliSense (Pylance), Debugging (Python Debugger), linting, formatting, refactoring, unit tests, and more. |
 | vscode.vm | VSCode is a modern, open-source code editor. |
