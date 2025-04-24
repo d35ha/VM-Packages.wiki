@@ -1,8 +1,10 @@
 # Continuous Integration (CI) Testing
 In every pull request (PR), the  [`ci.yml`](https://github.com/Ana06/VM-Packages/blob/main/.github/workflows/ci.yml) GitHub (GH) workflow runs the following tests:
-- **Linting** - To ensure new scripts and packages meet our code and structure requirements we run two linters:
+- **Linting** - We run:
+  - Several Python code formatters and linters: black, flake8 and isort)
   - The PowerShell script [`scripts\test\lint.ps1`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1), which runs [PSScriptAnalyzer](https://github.com/PowerShell/PSScriptAnalyzer), a static code checker for PowerShell.
-  - The Python script [`scripts\test\lint.py`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) which checks that some of our [coding conventions](Coding-Conventions) are followed.
+  - The Python script [`scripts\test\lint.py`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) which checks that some of our [coding conventions](Coding-Conventions) are followed. 
+
 - **Package installation** - To ensure packages install successfully we run the PowerShell script `scripts/test/test_install.ps1` which uses `choco install` to install all modified packages.
 
 The tests need to succeed to merge the PR. Once the PR is merged, the  [`ci.yml`](https://github.com/Ana06/VM-Packages/blob/main/.github/workflows/ci.yml) GitHub workflow automatically publishes the packages to the [MyGet `vm-packages` packages feed](https://www.myget.org/feed/Packages/vm-packages). This means they're immediately available to be installed in everyone's VM.
@@ -12,6 +14,9 @@ If a package breaks between the CI run and the merge of the PR (for example if t
 To detect issues publishing packages to MyGet, we run the [`compare_myget.yml`](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/compare_myget.yml) GH workflow daily to generate the [_MyGet Version Mismatches_ Wiki page](https://github.com/mandiant/VM-Packages/wiki/MyGet-Version-Mismatches). We also test the package installation daily using the [`daily.yml`](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/daily.yml) GH workflow, that generates the [_Daily Failures_ Wiki page](https://github.com/mandiant/VM-Packages/wiki/Daily-Failures).
 
 # Local testing
+
+**When adding or modifying Python code, you must run the Python code formatters and linters (black, flake8 and isort) locally using the same version and with the same options as in the CI ([`ci.yml`](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/ci.yml#L18))**.
+**When addition or modifying PowerShell code, you must run [`scripts\test\lint.ps1`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) locally.**
 
 **When adding or modifying a package (and when reviewing a package addition/modification), it is important to test the changes locally. Our test suite runs several linters and tests that the package is installed, but it doesn't start the tool to ensure it works correctly.** Uninstalling is best-effort and we are not testing uninstalling in our our CI, please test it also locally.
 
