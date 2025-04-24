@@ -1,7 +1,7 @@
 # Continuous Integration (CI) Testing
 In every pull request (PR), the  [`ci.yml`](https://github.com/Ana06/VM-Packages/blob/main/.github/workflows/ci.yml) GitHub (GH) workflow runs the following tests:
 - **Linting** - We run:
-  - Several Python code formatters and linters: black, flake8 and isort)
+  - Several Python code formatters and linters: black, flake8 and isort).
   - The PowerShell script [`scripts\test\lint.ps1`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1), which runs [PSScriptAnalyzer](https://github.com/PowerShell/PSScriptAnalyzer), a static code checker for PowerShell.
   - The Python script [`scripts\test\lint.py`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) which checks that some of our [coding conventions](Coding-Conventions) are followed. 
 
