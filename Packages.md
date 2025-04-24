@@ -170,6 +170,7 @@ Do not edit it manually.
 | Package | Description |
 | ------- | ----------- |
 | goresym.vm | Go symbol recovery tool |
+| gostringungarbler.vm | GoStringUngarbler deobfuscates strings in Go binaries obfuscated by garble |
 
 
 ## Hex Editors
