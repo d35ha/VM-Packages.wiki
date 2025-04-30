@@ -42,7 +42,7 @@ Because of that, the `.nuspec` file must only contain the fields below:
   <metadata>
     <id>tool-name.vm</id>
     <version>0.0.0</version>
-    <description>short description</description>
+    <description>ToolName is a tool that does something.</description>
     <authors>Author1, Author2</authors>
     <dependencies>
       <dependency id="common.vm" />
@@ -83,6 +83,7 @@ A `metapackage` is a package that installs and configures other packages via *de
 
 ### description
 The description should be short and not include version specific details or other information that is likely to change in a future version.
+The description should start with the tool name and end with a `.`.
 
 ### authors
 Authors of the software comma separated.
