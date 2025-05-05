@@ -120,5 +120,5 @@ Tool category, which must be a valid category from [categories.txt](https://raw.
 <tags>Disassemblers</tags>
 ```
 
-### projectUrl (optional)
+### projectUrl
 The tool home page URL. It can be omitted if there is no appropriate URL.
