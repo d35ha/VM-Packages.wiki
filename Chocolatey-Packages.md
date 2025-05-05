@@ -2,7 +2,7 @@ This repository contains the source code for the [Chocolatey](https://chocolatey
 * [FLARE VM](https://github.com/mandiant/flare-vm)
 * [CommandoVM](https://github.com/mandiant/commando-vm)
 
-Read Chocolatey documentation to learn about [what Chocolatey packages are](https://docs.chocolatey.org/en-us/getting-started#what-are-chocolatey-packages) and about the [general package creation proces](https://docs.chocolatey.org/en-us/create/create-packages).
+Read Chocolatey documentation to learn about [what Chocolatey packages are](https://docs.chocolatey.org/en-us/getting-started#what-are-chocolatey-packages) and about the [general package creation process](https://docs.chocolatey.org/en-us/create/create-packages).
 
 # Package Structure
 Packages consist of:
