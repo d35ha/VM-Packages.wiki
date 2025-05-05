@@ -4,6 +4,9 @@ This repository contains the source code for the [Chocolatey](https://chocolatey
 
 Read Chocolatey documentation to learn about [what Chocolatey packages are](https://docs.chocolatey.org/en-us/getting-started#what-are-chocolatey-packages) and about the [general package creation process](https://docs.chocolatey.org/en-us/create/create-packages).
 
+# MyGet
+MyGet is a cloud-based service that provides hosted package repositories (feeds) for distributing software packages, including those created for Chocolatey. Our CI automatically push packages in this repository to the [vm-packages MyGet feed](https://www.myget.org/feed/Packages/vm-packages).
+
 # Package Structure
 Packages consist of:
 
