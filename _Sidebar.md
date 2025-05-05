@@ -2,6 +2,7 @@
 * **[[Chocolatey Packages]]**
   * [Package Structure](Chocolatey-packages#package-structure)
   * [nuspec](Chocolatey-packages#nuspec)
+  * [MyGet](Chocolatey-packages#myget)
 * **[[Coding Conventions]]**
   * [`common.vm` dependency](Coding-Conventions#commonvm-dependency)
   * [Script to Generate Packages](Coding-Conventions#script-to-generate-packages)
