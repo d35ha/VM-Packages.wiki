@@ -43,49 +43,49 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
-| capesolo.vm | Standalone sandbox tool with unpacker and debugger |
-| ollydbg.plugin.ollydumpex.vm | This plugin is process memory dumper for OllyDbg and Immunity Debugger. OllyDumpEx = OllyDump + PE Dumper - obsoleted + useful features |
+| capesolo.vm | Capesolo is an standalone sandbox tool with unpacker and debugger. |
+| ollydbg.plugin.ollydumpex.vm | Ollydumpex plugin is process memory dumper for OllyDbg and Immunity Debugger. |
 | ollydbg.plugin.scyllahide.vm | ScyllaHide is an advanced open-source x64/x86 user mode Anti-Anti-Debug library. |
 | ollydbg.vm | OllyDbg is a 32-bit assembler level analysing debugger for Windows. Emphasis on binary code analysis makes it particularly useful in cases where source is unavailable. |
-| ollydbg2.plugin.ollydumpex.vm | This plugin is process memory dumper for OllyDbg2 and Immunity Debugger. OllyDumpEx = OllyDump + PE Dumper - obsoleted + useful features |
+| ollydbg2.plugin.ollydumpex.vm | Ollydumpex plugin is process memory dumper for OllyDbg2 and Immunity Debugger. |
 | ollydbg2.plugin.scyllahide.vm | ScyllaHide is an advanced open-source x64/x86 user mode Anti-Anti-Debug library. |
 | ollydbg2.vm | OllyDbg2 is a 32-bit assembler level analysing debugger for Windows. Emphasis on binary code analysis makes it particularly useful in cases where source is unavailable. |
-| ttd.vm | Time travel debugging command line utility. |
+| ttd.vm | TTD is a time travel debugging command line utility. |
 | windbg.vm | WinDbg is a debugger that can be used to analyze crash dumps, debug live user-mode and kernel-mode code, and examine CPU registers and memory. |
 | x64dbg.plugin.dbgchild.vm | DbgChild is an x64dbg plugin to automatically attach to spawned child processes. |
-| x64dbg.plugin.ollydumpex.vm | This plugin is process memory dumper for OllyDbg and Immunity Debugger. OllyDumpEx = OllyDump + PE Dumper - obsoleted + useful features |
+| x64dbg.plugin.ollydumpex.vm | Ollydumpex is process memory dumper for OllyDbg and Immunity Debugger. |
 | x64dbg.plugin.scyllahide.vm | ScyllaHide is an advanced open-source x64/x86 user mode Anti-Anti-Debug library. |
-| x64dbg.plugin.x64dbgpy.vm | Automating x64dbg using Python. |
-| x64dbg.vm | An open-source x64/x32 debugger for Windows. |
+| x64dbg.plugin.x64dbgpy.vm | X64dbgpy is a a plugin to access the API of x64dbg using Python. |
+| x64dbg.vm | X64dbg is an open-source x64/x32 debugger for Windows. |
 
 
 ## Delphi
 
 | Package | Description |
 | ------- | ----------- |
-| idr.vm | Interactive Delphi Reconstructor |
+| idr.vm | IDR (Interactive Delphi Reconstructor) is a decompiler for Delphi-written Windows32 EXEs and DLLs. |
 
 
 ## Disassemblers
 
 | Package | Description |
 | ------- | ----------- |
-| cutter.vm | Cutter is a FOSS dissassembler/decompiler |
-| ghidra.vm | A software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate in support of the Cybersecurity mission. |
-| idafree.vm | Free version of IDA Pro, a powerful Interactive DisAssembler and debugger. |
-| idapro.vm | IDA Pro 9 is an interactive DisAssembler and debugger. The installation requires an IDA Pro installer `ida-pro_9*.exe` (and optionally a license file) in the Desktop. Get your installer from https://hex-rays.com/ida-pro. |
+| cutter.vm | Cutter is a FOSS dissassembler/decompiler. |
+| ghidra.vm | Ghidra is a software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate in support of the Cybersecurity mission. |
+| idafree.vm | IDA Free is the free version of IDA Pro, a powerful Interactive DisAssembler and debugger. |
+| idapro.vm | IDA Pro 9 is an interactive DisAssembler and debugger. Requires `ida-pro_9*.exe` (optional `.hexlic`) from https://hex-rays.com/ida-pro in the Desktop. |
 
 
 ## Documents
 
 | Package | Description |
 | ------- | ----------- |
-| didier-stevens-beta.vm | Beta versions of Didier Stevens's software |
-| didier-stevens-suite.vm | Tools collection by Didier Stevens |
-| ezviewer.vm | Standalone, zero dependency viewer for .doc, .docx, .xls, .xlsx, .txt, .log, .rtf, .otd, .htm, .html, .mht, .csv, and .pdf. Any non-supported files are shown in a hex editor (with data interpreter!) |
+| didier-stevens-beta.vm | DidierStevensSuiteBeta is a collection of beta malware analysis tools by Didier Stevens. |
+| didier-stevens-suite.vm | DidierStevensSuite is a collection of malware analysis tools by Didier Stevens. |
+| ezviewer.vm | Ezviewer is a standalone, zero dependency document viewer and hex editor. |
 | microsoft-office.vm | Microsoft Office ProPlus2024Retail. |
 | offvis.vm | The Microsoft Office Visualization Tool (OffVis) is a tool from Microsoft that helps understanding the Microsoft Office binary file format in order to deconstruct .doc-, .xls- and .ppt-based targeted attacks. |
-| onenoteanalyzer.vm | A C# based tool for analyzing malicious OneNote documents. |
+| onenoteanalyzer.vm | OneNoteAnalyzer is a C# based tool for analyzing malicious OneNote documents. |
 | pdfstreamdumper.vm | PDFStreamDumper is a free, open source tool to analyze malicious PDF documents. |
 
 
