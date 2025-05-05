@@ -34,6 +34,7 @@ Because of that, the `.nuspec` file must only contain the fields below:
 - [authors](#authors)
 - [dependencies](#dependencies)
 - [tags](#category)
+- [projectUrl](#projectUrl) (optional)
 
 ## Template
 ```
@@ -48,6 +49,7 @@ Because of that, the `.nuspec` file must only contain the fields below:
       <dependency id="common.vm" />
     </dependencies>
     <tags>category</tags>
+    <projectUrl>https://tool_home_page</projectUrl>
   </metadata>
 </package>
 ```
@@ -117,3 +119,6 @@ Tool category, which must be a valid category from [categories.txt](https://raw.
 ```
 <tags>Disassemblers</tags>
 ```
+
+### projectUrl (optional)
+The tool home page URL. It can be omitted if there is no appropriate URL.
