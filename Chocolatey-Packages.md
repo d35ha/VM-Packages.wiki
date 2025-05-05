@@ -85,7 +85,7 @@ A `metapackage` is a package that installs and configures other packages via *de
 
 ### description
 The description of the tool functionality.
-The description must be short (max 175 characters) and not include version specific details or other information that is likely to change in a future version.
+The description must be short (max 175 characters) and not include version specific details, license information, or other information that is likely to change in a future version.
 The description should start with the tool name and end with a `.`.
 
 ### authors
