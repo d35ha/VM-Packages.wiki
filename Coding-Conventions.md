@@ -115,14 +115,12 @@ $toolDir = Join-Path ${Env:RAW_TOOLS_DIR} $toolName
 ```
 
 ## `$category`
-The tool category. It needs to be set to a category in [categories.txt](https://github.com/mandiant/VM-Packages/blob/main/categories.txt). 
-For example:
-
-```PowerShell
-$category = 'Utilities'
+The tool category read from the nuspec:
+```
+$category = VM-Get-Category($MyInvocation.MyCommand.Definition)
 ```
 
-If the package doesn 't create a shortcut in the tools directory (for example if it only installs libraries), then the package needs to be excluded in the `UsesInvalidCategory` linter.
+If the package doesn't create a shortcut in the tools directory (for example if it only installs libraries), then the package needs to be excluded in the `UsesInvalidCategory` linter.
 
 ## `$shortcutDir`
 Path to a subdirectory inside the tools shortcuts directory (i.e., `${Env:TOOL_LIST_DIR}`). The subdirectory includes the tool category.
