@@ -84,7 +84,8 @@ A `metapackage` is a package that installs and configures other packages via *de
 - When a metapackage is named after and installs/configures a specific tool (for instance `cygwin.vm` that installs/configures `cygwin`) lock the dependency version (e.g., `version="[3.2.0]"`) and use the locked version as the metapackage's version. If the dependency's version uses the 4th segment (e.g., `version="[2.0.1.20210213]"`) update the metapackage's version to use the current date (YYYYMMDD) in the 4th segment (i.e., `<version>2.0.1.20220224</version>`). Additionally, when a change is made to a metapackage, always use the current date in the 4th segment.
 
 ### description
-The description should be short and not include version specific details or other information that is likely to change in a future version.
+The description of the tool functionality.
+The description must be short (max 175 characters) and not include version specific details or other information that is likely to change in a future version.
 The description should start with the tool name and end with a `.`.
 
 ### authors
