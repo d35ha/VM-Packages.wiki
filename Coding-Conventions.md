@@ -18,6 +18,16 @@ Package installers should set their error preferences to `Stop` when possible to
 $ErrorActionPreference = 'Stop'
 ```
 
+All code in the installer that could fail should be inside a `try-catch` like the following for better exception logging:
+```
+try{
+    # code
+}
+catch{
+    VM-Write-Log-Exception $_
+}
+```
+
 Where possible, leverage the function `VM-Assert-Path` to assert specific paths exist in order to fail the package as quickly as possible. For instance, after downloading a tool check that the file path to the tool exists:
 
 ```PowerShell
