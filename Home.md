@@ -5,7 +5,7 @@ Ensure you check our documentation when starting contributing to the project:
 
 * **[[Chocolatey Packages]]**
   * [Package Structure](Chocolatey-packages#package-structure)
-  * [nuspec](Chocolatey-packages#nuspec) (`id`, `version` & its format, `description`, `authors`, `dependencies`, and `tags`)
+  * [nuspec](Chocolatey-packages#nuspec) (`id`, `version` & its format, `description`, `authors`, `dependencies`, `tags`, and `projectUrl`)
 * **[[Coding Conventions]]**
   * [`common.vm` dependency](Coding-Conventions#commonvm-dependency)
   * [Script to Generate Packages](Coding-Conventions#script-to-generate-packages)
