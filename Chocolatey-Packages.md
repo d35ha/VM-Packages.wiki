@@ -33,7 +33,7 @@ Because of that, the `.nuspec` file must only contain the fields below:
 - [description](#description)
 - [authors](#authors)
 - [dependencies](#dependencies)
-- [tags](#category)
+- [tags](#tags)
 - [projectUrl](#projectUrl) (optional)
 
 ## Template
