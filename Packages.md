@@ -112,14 +112,14 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
-| bindiff.vm | A comparison tool for binary files that assists in quickly finding differences and similarities in disassembled code |
-| die.vm | Detect It Easy, or abbreviated "DIE" is a program for determining types of files. |
-| exeinfope.vm | Displays metadata for a variety of file types and identifies many executable packers |
-| exiftool.vm | A tool for reeding and writing file metadata |
-| file.vm | A Windows port of the Linux `file` utility for checking header magics |
-| floss.vm | FLOSS uses advanced static analysis techniques to automatically deobfuscate strings from malware binaries. You can use it just like strings.exe to enhance basic static analysis of unknown binaries. |
-| hasher.vm | Hash all the things |
-| hashmyfiles.vm | HashMyFiles is small utility that allows you to calculate the MD5 and SHA1 hashes of one or more files in your system. You can easily copy the MD5/SHA1 hashes list into the clipboard, or save them into text/html/xml file. |
+| bindiff.vm | BinDiff is a comparison tool for binary files that finds differences and similarities in disassembled code. |
+| die.vm | DIE (Detect It Easy) is a tool for file type identification with signature-based and heuristic analysis. |
+| exeinfope.vm | Exeinfo PE displays metadata for a variety of file types and identifies many executable packers. |
+| exiftool.vm | ExifTool is a tool for reading, writing and manipulating metadata. |
+| file.vm | file is a Windows port of the Linux `file` utility for checking header magics. |
+| floss.vm | FLOSS automatically deobfuscates strings in malware using advanced static analysis, enhancing basic static analysis like strings.exe. |
+| hasher.vm | Hasher is a tool to calculate hashes. |
+| hashmyfiles.vm | HashMyFiles calculates and exports various file hashes (MD5, SHA256, etc.) to clipboard and multiple file formats. |
 | magika.vm | Magika is an AI powered file type detection tool that uses deep learning to provide accurate detection. |
 
 
@@ -169,8 +169,8 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
-| goresym.vm | Go symbol recovery tool |
-| gostringungarbler.vm | GoStringUngarbler deobfuscates strings in Go binaries obfuscated by garble |
+| goresym.vm | GoReSym is a Go symbol recovery tool. |
+| gostringungarbler.vm | GoStringUngarbler deobfuscates strings in Go binaries obfuscated by garble. |
 
 
 ## Hex Editors
@@ -458,20 +458,20 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
-| codetrack.vm | A free .NET Performance Profile and Execution Analyzer |
-| de4dot-cex.vm | A de4dot fork with full support for vanilla ConfuserEx |
-| dnlib.vm | .NET module/assembly reader/writer library |
-| dnspyex.vm | dnSpyEx is a unofficial continuation of the dnSpy project which is a debugger and .NET assembly editor. You can use it to edit and debug assemblies even if you don't have any source code available. |
-| dotdumper.vm | An automatic unpacker and logger for DotNet Framework targeting files |
-| dotnet-6.vm | Metapackage for .NET6 to ensure all packages use the same version. |
-| dotnet-8.vm | Metapackage for .NET8 to ensure all packages use the same version. |
-| dotnet-9.vm | Metapackage for .NET9 to ensure all packages use the same version. |
-| extreme_dumper.vm | .NET Assembly Dumper from memory of processes. |
-| garbageman.vm | A set of tools designed for .NET heap analysis. |
-| ilspy.vm | The open-source .NET assembly browser and decompiler. |
-| net-reactor-slayer.vm | NETReactorSlayer is an open source (GPLv3) deobfuscator and unpacker for Eziriz .NET Reactor. |
-| psnotify.vm | A POC tool to fight .NET anti-dumping tricks. |
-| rundotnetdll.vm | A simple utility to list all methods of a given .NET Assembly and to invoke them. |
-| sfextract.vm | command-line utility to extract files from single file bundles in .NET |
+| codetrack.vm | CodeTrack is a free .NET Performance Profile and Execution Analyzer. |
+| de4dot-cex.vm | de4dot CEx is a de4dot fork with full support for vanilla ConfuserEx. |
+| dnlib.vm | dnlib is a .NET module/assembly reader/writer library. |
+| dnspyex.vm | dnSpyEx is a unofficial continuation of the dnSpy project which is a debugger and .NET assembly editor. |
+| dotdumper.vm | DotDumper is an automatic unpacker and logger for DotNet Framework targeting files. |
+| dotnet-6.vm | .NET 6. |
+| dotnet-8.vm | .NET 8. |
+| dotnet-9.vm | .NET 9. |
+| extreme_dumper.vm | ExtremeDumper is a .NET Assembly Dumper from memory of processes. |
+| garbageman.vm | GarbageMan is a set of tools designed for .NET heap analysis. |
+| ilspy.vm | ILSpy is a .NET assembly browser and decompiler. |
+| net-reactor-slayer.vm | NETReactorSlayer is a deobfuscator and unpacker for Eziriz .NET Reactor. |
+| psnotify.vm | psnotify is a POC tool to fight .NET anti-dumping tricks. |
+| rundotnetdll.vm | RunDotNetDll is a utility to list all methods of a given .NET Assembly and to invoke them. |
+| sfextract.vm | sfextract extracts contents (assemblies, configuration, etc.) from .NET single file bundles. |
 
 
