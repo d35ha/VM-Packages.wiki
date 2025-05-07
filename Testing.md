@@ -97,11 +97,11 @@ Install `nodejs.vm`: `choco install nodejs.vm`.
 
 # Automated packages updates
 
-Out bot sends a PR weekly on Wednesdays (approximately at 22:21 UTC) to update packages and fix broken hashes executing the [update_packages.yml](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/update_packages.yml) GH workflow. This workflow can also be triggered manually by clicking `Run workflow`:
+Our bot sends a PR weekly on Wednesdays (approximately at 22:21 UTC) to update packages and fix broken hashes executing the [update_packages.yml](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/update_packages.yml) GH workflow. This workflow can also be triggered manually by clicking `Run workflow`:
 
 ![image](https://github.com/user-attachments/assets/f4a6b71c-6f0b-4474-afff-61467a324923)
 
-If the bot's PR hasn't been merged, the bot overwrites it when the [update_packages.yml](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/update_packages.yml) GH workflow is triggered again. If you review the PR, ensure it is merged before the bot overwrites it, as you most likely will have to review most of the changes again. It is recommended to trigger the update manually before start the review to ensure you review the latest updates, if the bot run was a few days ago, specially if you know an important tool update has happened till then. The workflow normally runs fast: between 10 and 60 minutes.
+If the bot's PR hasn't been merged, the bot overwrites it when the [update_packages.yml](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/update_packages.yml) GH workflow is triggered again. If you review the PR, ensure it is merged before the bot overwrites it, as you most likely will have to review most of the changes again. It is recommended to trigger the update manually before start the review to ensure you review the latest updates, if the bot run was a few days ago, especially if you know an important tool update has happened since then. The workflow normally runs fast: between 10 and 60 minutes.
 
 It is recommended to review the automated package update PR in a weekly or bi-weekly basis, as this way the number of packages to test is smaller and the review faster. This also ensures we always have the latest version of the tools!
 
