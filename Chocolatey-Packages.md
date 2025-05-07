@@ -126,4 +126,5 @@ The tool home page URL. It can be omitted if there is no appropriate URL.
 
 
 # MyGet
-MyGet is a cloud-based service that provides hosted package repositories (feeds) for distributing software packages, including those created for Chocolatey. Our CI automatically push packages in this repository to the [vm-packages MyGet feed](https://www.myget.org/feed/Packages/vm-packages).
+
+MyGet is a cloud-based service providing hosted package repositories (feeds) specifically designed for distributing software packages, including those managed by Chocolatey. Our [CI](https://github.com/mandiant/VM-Packages/wiki/Testing#continuous-integration-ci-testing) automatically publishes VM-Packages in this repository to the [`vm-packages` MyGet feed](https://www.myget.org/feed/Packages/vm-packages) (MyGet login required to access the URL). The reason we use MyGet is that `choco`, the CLI client for Chocolatey used by the FLARE-VM and Commando VM installers, is built to interact with dedicated package feed APIs. MyGet provides this necessary infrastructure, allowing `choco` to efficiently search for, retrieve, and install packages based on metadata and versioning through its specialized feed API.
