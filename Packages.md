@@ -6,12 +6,12 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
-| c3.vm | C3 (Custom Command and Control) is a tool that allows Red Teams to rapidly develop and utilise esoteric command and control channels (C2). It's a framework that extends other red team tooling, such as the commercial Cobalt Strike (CS) product via ExternalC2. |
-| covenant.vm | Covenant is a .NET command and control framework that aims to highlight the attack surface of .NET, make the use of offensive .NET tradecraft easier, and serve as a collaborative command and control platform for red teamers. |
+| c3.vm | C3 (Custom Command and Control) enables rapid prototyping of custom C2 channels, integrating with existing offensive toolkits. |
+| covenant.vm | Covenant is a collaborative .NET C2 framework for red teamers.. |
 | merlin.vm | Merlin is a cross-platform post-exploitation Command and Control server and agent written in Go. |
 | metasploit.vm | A computer security project that provides information about security vulnerabilities, aids in penetration testing, and IDS signature development. |
 | sliver.vm | Sliver is an open source cross-platform adversary emulation/red team framework. |
-| wmimplant.vm | WMImplant is a PowerShell based tool that leverages WMI to both perform actions against targeted machines, but also as the C2 channel for issuing commands and receiving results. |
+| wmimplant.vm | WMImplant is a PowerShell tool using WMI for remote actions and as a C2 channel. |
 
 
 ## Credential Access
@@ -21,7 +21,7 @@ Do not edit it manually.
 | adconnectdump.vm | This toolkit offers several ways to extract and decrypt stored Azure AD and Active Directory credentials from Azure AD Connect servers. |
 | asreproast.vm | Project that retrieves crackable hashes from KRB5 AS-REP responses for users without kerberoast preauthentication enabled. |
 | credninja.vm | This tool will tell you if the credentials you dumped are valid on the domain, and if you have local administrator access to a host. |
-| dumpert.vm | This tool demonstrates the use of direct System Calls and API unhooking and combines these techniques in a proof of concept code which can be used to create a LSASS memory dump using Cobalt Strike. |
+| dumpert.vm | Dumpert is a LSASS memory dumper using direct system calls and API unhooking. |
 | getlapspasswords.vm | PowerShell function to pull the local admin passwords from LDAP, stored there by LAPS. |
 | hashcat.vm | Hashcat is a fast password recovery utility. |
 | internal-monologue.vm | Internal Monologue Attack: Retrieving NTLM Hashes without Touching LSASS |
@@ -84,7 +84,7 @@ Do not edit it manually.
 | didier-stevens-suite.vm | DidierStevensSuite is a collection of malware analysis tools by Didier Stevens. |
 | ezviewer.vm | Ezviewer is a standalone, zero dependency document viewer and hex editor. |
 | microsoft-office.vm | Microsoft Office ProPlus2024Retail. |
-| offvis.vm | The Microsoft Office Visualization Tool (OffVis) is a tool from Microsoft that helps understanding the Microsoft Office binary file format in order to deconstruct .doc-, .xls- and .ppt-based targeted attacks. |
+| offvis.vm | OffVis is an office visualization tool for understanding and deconstructing targeted attacks in .doc, .xls, and .ppt files. |
 | onenoteanalyzer.vm | OneNoteAnalyzer is a C# based tool for analyzing malicious OneNote documents. |
 | pdfstreamdumper.vm | PDFStreamDumper is a free, open source tool to analyze malicious PDF documents. |
 
@@ -98,14 +98,14 @@ Do not edit it manually.
 | petitpotam.vm | PoC tool to coerce Windows hosts to authenticate to other machines via MS-EFSRPC EfsRpcOpenFileRaw or other functions |
 | powermad.vm | Powermad includes a set of functions for exploiting ms-DS-MachineAccountQuota without attaching an actual system to AD |
 | powersploit.vm | PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment. |
-| powerupsql.vm | PowerUpSQL includes functions that support SQL Server discovery, weak configuration auditing, privilege escalation on scale, and post exploitation actions such as OS command execution. |
+| powerupsql.vm | PowerUpSQL helps with SQL Server discovery, weak config audits, privilege escalation, and post-exploitation OS command execution. |
 | powerzure.vm | PowerZure is a PowerShell project created to assess and exploit resources within Microsoft’s cloud platform, Azure. |
 | sharpdpapi.vm | SharpDPAPI is a C# port of some DPAPI functionality from @gentilkiwi's Mimikatz project. |
 | sharpup.vm | SharpUp is a C# port of various PowerUp functionality for auditing potential privilege escalation paths. |
 | spoolsample.vm | PoC tool to coerce Windows hosts authenticate to other machines via the MS-RPRN RPC interface. |
 | sqlrecon.vm | MSSQL toolkit for reconnaissance and post-exploitation |
 | teamfiltration.vm | TeamFiltration is a cross-platform framework for enumerating, spraying, exfiltrating, and backdooring O365 AAD accounts. |
-| whisker.vm | Whisker is a C# tool for taking over Active Directory user and computer accounts by manipulating their msDS-KeyCredentialLink attribute, effectively adding "Shadow Credentials" to the target account. |
+| whisker.vm | Whisker is a C# tool for Active Directory account takeover via shadow credential injection through msDS-KeyCredentialLink manipulation. |
 
 
 ## File Information
@@ -136,7 +136,7 @@ Do not edit it manually.
 | dcode.vm | Utility for converting data found on desktop and mobile devices into human-readable timestamps. |
 | event-log-explorer.vm | Software solution for viewing, analyzing and monitoring events recorded in Microsoft Windows event logs. |
 | evtxecmd.vm | Event log (evtx) parser with standardized CSV, XML, and json output! Custom maps, locked file support, and more! |
-| ftk-imager.vm | The tool provides full disk imaging capabilities, mount images, preview data from forensic images, and seamlessly export files in common forensic formats, with an option for RAM capture. |
+| ftk-imager.vm | FTK Imager is a data preview and imaging tool used to acquire electronic evidence in a forensically sound manner. |
 | hayabusa.vm | Windows event log fast forensics timeline generator and threat hunting tool |
 | jlecmd.vm | Jump List parser |
 | jumplist_explorer.vm | GUI based Jump List viewer |
@@ -255,13 +255,13 @@ Do not edit it manually.
 | fakenet-ng.vm | FakeNet-NG is a dynamic network analysis tool. |
 | fiddler.vm | Intercepts, decrypts, and analyzes HTTPS traffic |
 | internet_detector.vm | Tool that changes the background and a taskbar icon if it detects internet connectivity |
-| networkminer.vm | NetworkMiner is an open source Network Forensic Analysis Tool for Windows, but also works in Linux or Mac OS X. NetworkMiner can be used as a passive network sniffer in order to detect operating systems, sessions, hostnames, open ports etc. without putting any traffic on the network. NetworkMiner can also parse PCAP files for off-line analysis and to reassemble transmitted files and certificates from PCAP files. |
+| networkminer.vm | NetworkMiner is a network forensics tool for extracting artifacts (files, images, emails, passwords) from PCAP files and live traffic.  |
 | nmap.vm | Port scanning utility and nc replacement with extended features |
 | npcap.vm | Npcap is an architecture for packet capture and network analysis for Windows operating systems, consisting of a software library and a network driver. |
 | openvpn.vm | OpenVPN is a full-featured open source SSL VPN solution that accommodates a wide range of configurations. |
 | powercat.vm | PowerShell implementation of netcat functionality |
 | putty.vm | PuTTY is a free implementation of SSH and Telnet for Windows and Unix platforms, along with an xterm terminal emulator. |
-| streamdivert.vm | StreamDivert has the ability to relay all incoming SMB connections to port 445 to another server, or only relay specific incoming SMB connections from a specific set of source IP's to another server. |
+| streamdivert.vm | StreamDivert is a tool to man-in-the-middle or relay in and outgoing network connections on a system. |
 | telnet.vm | A network protocol used to virtually access a computer and to provide a two-way, collaborative and text-based communication channel between two machines |
 | windump.vm | Windows version of tcpdump, the command line network analyzer for UNIX |
 | wireshark.vm | Wireshark lets you capture and interactively browse the traffic running on a computer network. |
@@ -326,7 +326,7 @@ Do not edit it manually.
 | chrome.extensions.vm | A package for multiple useful chrome extensions from the Chrome webstore. |
 | cmder.vm | Metapackage for cmder |
 | cygwin.vm | Wrapper for cygwin and useful cygwin packages |
-| dokan.vm | Dokan simplifies the creation of custom file systems on Windows without the complexity of developing kernel-level drivers, offering an accessible solution for file system development, similar to FUSE on Linux. |
+| dokan.vm | Dokan simplifies Windows custom file system creation, similar to Linux's FUSE, without requiring device drivers. |
 | googlechrome.vm | Chrome is a popular web browser. |
 | ipython.vm | A powerful interactive Python shell |
 | nasm.vm | Netwide Assembler |
@@ -365,18 +365,18 @@ Do not edit it manually.
 | bloodhound.vm | BloodHound uses graph theory to reveal the hidden and often unintended relationships within an Active Directory environment. |
 | egress-assess.vm | Egress-Assess is a tool used to test egress data detection capabilities. |
 | gobuster.vm | Directory/file and DNS busting tool written in Go |
-| gowitness.vm | Website screenshot utility written in Golang, that uses Chrome Headless to generate screenshots of web interfaces using the command line, with a handy report viewer to process results. |
+| gowitness.vm | gowitness uses Chrome Headless for website screenshots and provides a built-in report viewer. |
 | group3r.vm | Group3r is a tool for pentesters and red teamers to rapidly enumerate relevant settings in AD Group Policy, and to identify exploitable misconfigurations. |
 | ldapnomnom.vm | Anonymously bruteforce Active Directory usernames from Domain Controllers by abusing LDAP Ping requests (cLDAP) |
 | mfasweep.vm | MFASweep is a PowerShell script that attempts to log in to various Microsoft services using a provided set of credentials and will attempt to identify if MFA is enabled. |
 | netgpppassword.vm | .NET/C# implementation of Get-GPPPassword. Retrieves the plaintext password and other information for accounts pushed through Group Policy Preferences. |
 | outflank-c2-tool-collection.vm | Contains a collection of tools which integrate with Cobalt Strike (and possibly other C2 frameworks) through BOF and reflective DLL loading techniques. |
-| routesixtysink.vm | Route Sixty-Sink is an open source tool that enables defenders and security researchers alike to quickly identify vulnerabilities in any .NET assembly using automated source-to-sink analysis. |
+| routesixtysink.vm | Route Sixty-Sink identifies .NET assembly vulnerabilities using automated source-to-sink analysis. |
 | seatbelt.vm | Seatbelt is a C# project that performs a number of security oriented host-survey "safety checks" relevant from both offensive and defensive security perspectives. |
 | sharphound.vm | SharpHound is an Active Directory ingester tool for BloodHound. |
 | sharpview.vm | .NET port of PowerView used for information gathering within Active Directory |
 | sharpwmi.vm | SharpWMI is a C# implementation of various WMI functionality. |
-| situational-awareness-bof.vm | Provides a set of basic situational awareness commands implemented in a Beacon Object File (BOF). This allows you to perform some checks on a host before you begin executing commands that may be more invasive. |
+| situational-awareness-bof.vm | Situational Awareness BOF offers basic host checks in a Beacon Object File, enabling pre-execution reconnaissance before more invasive commands. |
 | snaffler.vm | Snaffler is a tool for enumerating accessible SMB shares in an Active Directory environment. |
 | trustedsec-remote-ops-bof.vm | Addition to Situational Awareness BOFs intended for single task Windows primitives such as creating a task, stopping a service, etc. |
 
@@ -386,9 +386,9 @@ Do not edit it manually.
 | Package | Description |
 | ------- | ----------- |
 | reg_export.vm | A CLI that exports the raw content of a registry value to a file |
-| regcool.vm | In addition to all the features that you can find in RegEdit and RegEdt32, RegCool adds many powerful features that allow you to work faster and more efficiently with registry related tasks |
+| regcool.vm | RegCool is a flexible editor for the Windows registry database. |
 | registry_explorer.vm | Registry viewer with searching, multi-hive support, plugins, and more. Handles locked files |
-| regshot.vm | Regshot is a small, free and open-source registry compare utility that allows you to quickly take a snapshot of your registry and then compare it with a second one - done after doing system changes or installing a new software product. |
+| regshot.vm | Regshot is a registry comparison tool for tracking system changes by comparing registry snapshots. |
 | total-registry.vm | Replacement for the Windows built-in Regedit.exe tool with improved features. |
 
 
