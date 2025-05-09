@@ -18,7 +18,7 @@ To detect issues publishing packages to MyGet, we run the [`compare_myget.yml`](
 **When adding or modifying Python code, you must run the Python code formatters and linters (black, flake8 and isort) locally using the same version and with the same options as in the CI ([`ci.yml`](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/ci.yml#L18))**.
 **When addition or modifying PowerShell code, you must run [`scripts\test\lint.ps1`](https://github.com/mandiant/VM-Packages/blob/main/scripts/test/lint.ps1) locally.**
 
-**When adding or modifying a package (and when reviewing a package addition/modification), it is important to test the changes locally. Our test suite runs several linters and tests that the package is installed, but it doesn't start the tool to ensure it works correctly.** Uninstalling is best-effort and we are not testing uninstalling in our our CI, please test it also locally.
+**When adding or modifying a package (and when reviewing a package addition/modification), it is important to test the changes locally in Windows 10. Our test suite runs several linters and tests that the package is installed, but it doesn't start the tool to ensure it works correctly.** Uninstalling is best-effort and we are not testing uninstalling in our our CI, please test it also locally.
 
 The best way to test packages is to install the `installer.vm` package with few or no packages in a fresh Windows VM. An easy way to achieve this is to perform a minimal installation of FLARE-VM.
 
@@ -106,7 +106,7 @@ If the bot's PR hasn't been merged, the bot overwrites it when the [update_packa
 It is recommended to review the automated package update PR in a weekly or bi-weekly basis, as this way the number of packages to test is smaller and the review faster. This also ensures we always have the latest version of the tools!
 
 ## Testing package updates
-To review a PR with several package updates, you need to test every of the packages in the PR individually in a clean minimal FLARE-VM installation as described in the [_local testing_ section](#local-testing). Ensure the tool is installed and it executes as expected by:
+To review a PR with several package updates, you need to test every of the packages in the PR individually in a clean minimal Windows 10 FLARE-VM installation as described in the [_local testing_ section](#local-testing). Ensure the tool is installed and it executes as expected by:
 - **Checking the shortcut in the Tools directory starts the tool without issues**, or that the tool file(s) are downloaded correctly in case no shortcut is created.
 - **Quickly (no more than 2 minutes) testing the tool functionality**. This is important for packages in the FLARE-VM default configuration, but optional for other packages if you are not familiar with the tool. Examples:
   - **Wireshark**: Start the tool and start capturing packages. Ensure some packages have been captured (if needed generating some traffic).
