@@ -70,6 +70,7 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
+| binaryninja.vm | Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform built by reverse engineers, for reverse engineers. |
 | cutter.vm | Cutter is a FOSS dissassembler/decompiler. |
 | ghidra.vm | Ghidra is a software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate in support of the Cybersecurity mission. |
 | idafree.vm | IDA Free is the free version of IDA Pro, a powerful Interactive DisAssembler and debugger. |
