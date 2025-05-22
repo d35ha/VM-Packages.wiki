@@ -28,6 +28,8 @@ catch{
 }
 ```
 
+Note that helpers functions like `VM-Install-From-Zip` place all the code inside a try-catch. Consequently if your package only assigns some variables and calls a helper function, it does not need (and must not have) a try-catch block.
+
 Where possible, leverage the function `VM-Assert-Path` to assert specific paths exist in order to fail the package as quickly as possible. For instance, after downloading a tool check that the file path to the tool exists:
 
 ```PowerShell
