@@ -71,7 +71,8 @@ For example:
 
 **What if there is no clear version?**
 
-- If the tool/code does NOT specify a version or installs several tools, use the scheme `0.0.0.YYYYMMDD`.
+If the tool/code does NOT specify a version or installs several tools, use the scheme `0.0.0.YYYYMMDD`.
+If the tool is installed using an URL that does not include the version, also use the scheme `0.0.0.YYYYMMDD`
 
 **When do I update the a package's version string?**
 
