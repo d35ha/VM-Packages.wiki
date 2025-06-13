@@ -409,6 +409,7 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
+| angr.vm | angr is a multi-architecture binary analysis toolkit providing features like disassembly, IR lifting, program instrumentation, symbolic execution, and decompilation. |
 | apimonitor.vm | API Monitor lets you monitor and control API calls made by applications and services. |
 | bstrings.vm | Find them strings yo. Built in regex patterns. Handles locked files |
 | capa-explorer-web.vm | Web interface for exploring and understanding capa results |
