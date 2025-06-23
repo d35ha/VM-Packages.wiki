@@ -163,7 +163,6 @@ Do not edit it manually.
 | timeline_explorer.vm | View CSV and Excel files, filter, group, sort, etc. with ease |
 | vscmount.vm | Mount all VSCs on a drive letter to a given mount point |
 | wxtcmd.vm | Windows 10 Timeline database parser |
-| yara.vm | The pattern matching swiss knife |
 
 
 ## Go
@@ -429,6 +428,7 @@ Do not edit it manually.
 | systeminformer.vm | A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. |
 | vnc-viewer.vm | Tool for connecting to and interacting with VNC servers. |
 | winscp.vm | WinSCP is an open source free SFTP client, SCP client, FTPS client and FTP client for Windows. Its main function is file transfer between a local and a remote computer. |
+| yara.vm | YARA helps identify and classify malware by creating rules based on textual or binary patterns. |
 
 
 ## Visual Basic
