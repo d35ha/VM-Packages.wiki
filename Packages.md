@@ -177,7 +177,7 @@ Do not edit it manually.
 
 | Package | Description |
 | ------- | ----------- |
-| 010editor.vm | Professional text and hex editor with Binary Templates technology. |
+| 010editor.vm | 010 Editor is a text and hex editor with Binary Templates technology. Takes long to install. |
 | hxd.vm | Freeware hex editor |
 | imhex.vm | A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. |
 
@@ -274,7 +274,7 @@ Do not edit it manually.
 | dependencywalker.vm | Scans PE files and builds a hierarchical tree diagram of all dependent modules |
 | dll-to-exe.vm | Converts a DLL into a ready-to-use EXE |
 | explorersuite.vm | A suite of tools including CFF Explorer and a process viewer. |
-| pdbs.pdbresym.vm | Download PDBs |
+| pdbs.pdbresym.vm | PDBs downloaded using PDBReSym. Requires substantial disk space. |
 | pe_unmapper.vm | Small tool to convert beteween the PE alignments (raw and virtual) |
 | peanatomist.vm | PE Analysis tool providing detailed information |
 | pebear.vm | Delivers fast and flexible "first view" for malware analysts |
@@ -337,7 +337,7 @@ Do not edit it manually.
 | tor-browser.vm | The Tor software protects you by bouncing your communications around a distributed network of relays run by volunteers all around the world. |
 | vcbuildtools.vm | Metapackage that requires the dependencies visualstudio2017buildtools and visualstudio2017-workload-vctools |
 | vcredist140.vm | Metapackage for Python 3 to ensure all packages use the same Python version. |
-| visualstudio.vm | Visual Studio is an IDE, installed with useful components and workloads. |
+| visualstudio.vm | Visual Studio is an IDE, installed with useful components and workloads. Takes long to install and requires substantial disk space. |
 | vscode.extension.jupyter.vm | Jupyter notebook support, interactive programming and computing that supports Intellisense, debugging and more. |
 | vscode.extension.python.vm | Python language support with extension access points for IntelliSense (Pylance), Debugging (Python Debugger), linting, formatting, refactoring, unit tests, and more. |
 | vscode.vm | VSCode is a modern, open-source code editor. |
@@ -417,7 +417,7 @@ Do not edit it manually.
 | cyberchef.vm | The Cyber Swiss Army Knife - a web app for encryption, encoding, compression, data analysis, and more. |
 | keystone.vm | Keystone is a Python library providing a multi-platform, multi-architecture assembler. |
 | map.vm | Handful of small utility type applications useful for analyzing malicious code. |
-| pdbresym.vm | Download PDBs |
+| pdbresym.vm | PDBReSym simplifies and optimizes interacting with the Microsoft Symbol Server to download PDBs. |
 | pma-labs.vm | Binaries for the book Practical Malware Analysis |
 | procdot.vm | Creates visual graphs from procmon output |
 | rat-king-parser.vm | multi-family RAT config parser/extractor |
