@@ -189,17 +189,17 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [**ida.plugin.capa.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.capa.vm) | capa explorer is an IDAPython plugin that integrates capa with IDA Pro. |
-| [**ida.plugin.comida.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.comida.vm) | IDA Plugin that help analyzing modules using COM. |
-| [**ida.plugin.dereferencing.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.dereferencing.vm) | IDA Pro plugin that implements new registers and stack views. |
-| [**ida.plugin.diaphora.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.diaphora.vm) | Diaphora is a program diffing IDA plugin. |
-| [**ida.plugin.flare.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.flare.vm) | IDA Pro plugins used by the FLARE team. |
-| [ida.plugin.hashdb.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hashdb.vm) | Malware string hash lookup plugin for IDA Pro |
-| [**ida.plugin.hrtng.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hrtng.vm) | IDA Pro plugin with features such as decryption, automation, deobfuscation, patching, lib code recognition and pseudocode transformations. |
-| [**ida.plugin.ifl.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.ifl.vm) | Interactive Functions List IDA Pro plugin. |
-| [ida.plugin.lighthouse.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.lighthouse.vm) | A powerful coverage explorer. |
-| [**ida.plugin.xray.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.xray.vm) | Hexrays decompiler plugin that colorizes and filters the decompiler's output based on regular expressions |
-| [**ida.plugin.xrefer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.xrefer.vm) | Custom navigation interface within IDA. |
+| [**ida.plugin.capa.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.capa.vm) | capa explorer is an IDAPython plugin that integrates capa with IDA Pro. [Link](https://github.com/mandiant/capa) |
+| [**ida.plugin.comida.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.comida.vm) | ComIDA is an IDAPython Plugin that help analyzing modules using COM. [Link](https://github.com/airbus-cert/comida) |
+| [**ida.plugin.dereferencing.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.dereferencing.vm) | deREferencing is an IDAPython plugin that enhances registers and stack views by adding dereferenced pointers, colors, and other useful information. [Link](https://github.com/danigargu/deREferencing) |
+| [**ida.plugin.diaphora.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.diaphora.vm) | Diaphora is an IDAPython plugin that performs advanced program diffing by comparing assembler, pseudo-code, functions, and data structures. [Link](https://github.com/joxeankoret/diaphora) |
+| [**ida.plugin.flare.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.flare.vm) | FLARE IDAPython plugins include Shellcode Hashes to find API calls from hashes and ApplyCalleeType to apply function prototypes to indirect calls. [Link](https://github.com/mandiant/flare-ida) |
+| [ida.plugin.hashdb.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hashdb.vm) | HashDB is an IDAPython plugin that connects to an online community library to look up hashes, identifying API names and strings in malware. [Link](https://github.com/OALabs/hashdb) |
+| [**ida.plugin.hrtng.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hrtng.vm) | hrtng is an IDA Pro plugin with features such as decryption, automation, deobfuscation, patching, lib code recognition and pseudocode transformations. [Link](https://github.com/KasperskyLab/hrtng) |
+| [**ida.plugin.ifl.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.ifl.vm) | IFL (Interactive Functions List) is an IDAPython plugin for navigating function references and importing reports from tools like PE-sieve. [Link](https://github.com/hasherezade/ida_ifl) |
+| [ida.plugin.lighthouse.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.lighthouse.vm) | Lighthouse is an IDAPython plugin that explores code coverage, providing interactive controls to study execution maps. [Link](https://github.com/gaasedelen/lighthouse) |
+| [**ida.plugin.xray.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.xray.vm) | xray is an IDAPython plugin that filters and colorizes Hexrays decompiler output based on regular expressions to highlight interesting code patterns. [Link](https://github.com/patois/xray) |
+| [**ida.plugin.xrefer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.xrefer.vm) | XRefer is an IDAPython plugin that provides a custom navigation interface with path graphs and Gemini-powered descriptions to speed up analysis. [Link](https://github.com/mandiant/xrefer) |
 
 
 ## InnoSetup
