@@ -438,8 +438,8 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [**vb-decompiler-lite.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/vb-decompiler-lite.vm) | Visual Basic decompiler |
-| [**vbdec.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/vbdec.vm) | VBDec works as a VB6 disassembler, PCode debugger, structure viewer for all vb6 executables, and can generate IDA scripts to integrate structures and named function offsets. |
+| [**vb-decompiler-lite.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/vb-decompiler-lite.vm) | VB Decompiler is a decompiler for Visual Basic, VB.NET and C# applications. [Link](https://www.vb-decompiler.org) |
+| [**vbdec.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/vbdec.vm) | VBDec is a VB File format viewer, P-Code Disassembler and debugger. [Link](https://sandsprite.com/vbdec) |
 
 
 ## Web Application
