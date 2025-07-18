@@ -10,9 +10,9 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 | Package | Description |
 | ------- | ----------- |
 | [c3.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/c3.vm) | C3 (Custom Command and Control) enables rapid prototyping of custom C2 channels, integrating with existing offensive toolkits. [Link](https://github.com/WithSecureLabs/C3) |
-| [covenant.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/covenant.vm) | Covenant is a collaborative .NET C2 framework for red teamers.. [Link](https://github.com/cobbr/Covenant) |
+| [covenant.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/covenant.vm) | Covenant is a collaborative .NET C2 framework for red teamers. [Link](https://github.com/cobbr/Covenant) |
 | [merlin.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/merlin.vm) | Merlin is a cross-platform post-exploitation Command and Control server and agent written in Go. |
-| [metasploit.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/metasploit.vm) | A computer security project that provides information about security vulnerabilities, aids in penetration testing, and IDS signature development. |
+| [metasploit.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/metasploit.vm) | Metasploit is a penetration testing framework for finding vulnerabilities, penetration testing, and developing IDS signatures. [Link](https://docs.metasploit.com) |
 | [sliver.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/sliver.vm) | Sliver is an open source cross-platform adversary emulation/red team framework. |
 | [wmimplant.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/wmimplant.vm) | WMImplant is a PowerShell tool using WMI for remote actions and as a C2 channel. [Link](https://github.com/RedSiege/WMImplant) |
 
@@ -73,7 +73,7 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [**binaryninja.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/binaryninja.vm) | Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform built by reverse engineers, for reverse engineers. |
+| [**binaryninja.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/binaryninja.vm) | Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform. [Link](https://binary.ninja) |
 | [cutter.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/cutter.vm) | Cutter is a FOSS dissassembler/decompiler. [Link](https://github.com/rizinorg/cutter) |
 | [**ghidra.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ghidra.vm) | Ghidra is a software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate in support of the Cybersecurity mission. [Link](https://www.nsa.gov/ghidra) |
 | [**idafree.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/idafree.vm) | IDA Free is the free version of IDA Pro, a powerful Interactive DisAssembler and debugger. [Link](https://hex-rays.com/ida-free) |
@@ -181,8 +181,8 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 | Package | Description |
 | ------- | ----------- |
 | [**010editor.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/010editor.vm) | 010 Editor is a text and hex editor with Binary Templates technology. Takes long to install. [Link](https://www.sweetscape.com/010editor/) |
-| [**hxd.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/hxd.vm) | Freeware hex editor |
-| [imhex.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/imhex.vm) | A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. |
+| [**hxd.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/hxd.vm) | HxD is a fast hex editor for inspecting and editing large files, raw disks, and RAM. [Link](https://mh-nexus.de/en/hxd) |
+| [imhex.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/imhex.vm) | ImHex is a hex editor with a custom pattern language, data inspector, disassembler, and file diffing capabilities [Link](https://github.com/WerWolv/ImHex) |
 
 
 ## IDA Plugins
@@ -206,10 +206,10 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [**ifpstools.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ifpstools.vm) | IFPSTools.NET: tools for working with RemObject PascalScript compiled bytecode files |
-| [**innoextract.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/innoextract.vm) | A tool to extract Inno Setup installers. |
-| [**innounp.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/innounp.vm) | Unpacker for Inno Setup installers. |
-| [**isd.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/isd.vm) | Inno Setup Decompiler |
+| [**ifpstools.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ifpstools.vm) | IFPSTools.NET creates, modifies, assembles, and disassembles RemObjects compiled bytecode files. [Link](https://github.com/Wack0/IFPSTools.NET) |
+| [**innoextract.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/innoextract.vm) | innoextract unpacks Inno Setup installers and variants. [Link](https://constexpr.org/innoextract) |
+| [**innounp.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/innounp.vm) | innounp unpacks Inno Setup installers. [Link](https://github.com/WhatTheBlock/innounp) |
+| [**isd.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/isd.vm) | Inno Setup Decompiler provides a useful UI to analyze Inno Setup compiled code scripts. |
 
 
 ## Java and Android
@@ -318,7 +318,7 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [juicypotato.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/juicypotato.vm) | Local Privilege Escalation tool that abuses the SeImpersonatePrivilege to go from a Windows Service Account to NT AUTHORITY\SYSTEM |
+| [juicypotato.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/juicypotato.vm) | Juicy Potato is a local privilege escalation tool for Windows, allowing elevation from a service account to NT AUTHORITY\SYSTEM by abusing COM servers. [Link](https://github.com/ohpe/juicy-potato) |
 
 
 ## Productivity Tools
@@ -351,12 +351,12 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [**libraries.python3.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/libraries.python3.vm) | Metapackage to install common Python libraries |
-| [**pycdas.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdas.vm) | Python byte-code disassembler |
-| [**pycdc.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdc.vm) | Python decompiler |
-| [python3.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/python3.vm) | Metapackage for Python 3 to ensure all packages use the same Python version. |
-| [**uncompyle6.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/uncompyle6.vm) | A decompiler for Python 1.0-3.8. |
-| [**unpyc3.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/unpyc3.vm) | A decompiler for Python 3.7+. |
+| [**libraries.python3.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/libraries.python3.vm) | Python 3 libraries useful for common reverse engineering tasks. |
+| [**pycdas.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdas.vm) | pycdas is a Python byte-code disassembler. [Link](https://github.com/zrax/pycdc) |
+| [**pycdc.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdc.vm) | pycdc is a Python decompiler. [Link](https://github.com/zrax/pycdc) |
+| [python3.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/python3.vm) | Python 3. |
+| [**uncompyle6.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/uncompyle6.vm) | uncompyle6 is a decompiler for Python 1.0-3.8. [Link](https://github.com/rocky/python-uncompyle6) |
+| [**unpyc3.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/unpyc3.vm) | unpyc3 is a decompiler for Python 3.7+. [Link](https://github.com/greyblue9/unpyc37-3.10) |
 
 
 ## Reconnaissance
@@ -446,7 +446,7 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [burp-free.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/burp-free.vm) | Burp Suite Community Edition is PortSwigger's free integrated platform for performing security testing of web applications. |
+| [burp-free.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/burp-free.vm) | Burp Suite Community Edition is the free version of the platform for web application security testing, used to find and exploit vulnerabilities. [Link](https://portswigger.net/burp/communitydownload) |
 
 
 ## Wordlists
