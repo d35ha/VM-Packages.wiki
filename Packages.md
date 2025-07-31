@@ -290,7 +290,7 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [advanced-installer.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/advanced-installer.vm) | Advanced Installer is a Windows installer authoring tool that can be used to analyze MSI files. |
+| [**advanced-installer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/advanced-installer.vm) | Advanced Installer is a Windows installer authoring tool that can be used to analyze MSI files. |
 | [**asar.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/asar.vm) | asar decompresses .asar archives |
 | [**autoit-ripper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/autoit-ripper.vm) | Extracts compiled AutoIt scripts from PE executables. |
 | [**pkg-unpacker.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pkg-unpacker.vm) | Unpacker for pkg applications. |
