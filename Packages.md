@@ -412,7 +412,7 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [angr.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/angr.vm) | angr is a multi-architecture binary analysis toolkit providing features like disassembly, IR lifting, program instrumentation, symbolic execution, and decompilation. |
+| [**angr.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/angr.vm) | angr is a multi-architecture binary analysis toolkit providing features like disassembly, IR lifting, program instrumentation, symbolic execution, and decompilation. |
 | [**apimonitor.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/apimonitor.vm) | API Monitor lets you monitor and control API calls made by applications and services. |
 | [bstrings.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/bstrings.vm) | Find them strings yo. Built in regex patterns. Handles locked files |
 | [**capa-explorer-web.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/capa-explorer-web.vm) | Web interface for exploring and understanding capa results |
