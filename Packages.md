@@ -180,7 +180,7 @@ The packages in the [FLARE-VM default configuration](https://raw.githubuserconte
 
 | Package | Description |
 | ------- | ----------- |
-| [**010editor.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/010editor.vm) | 010 Editor is a text and hex editor with Binary Templates technology. Takes long to install. [Link](https://www.sweetscape.com/010editor/) |
+| [**010editor.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/010editor.vm) | 010 Editor is a text and hex editor with Binary Templates technology. [Link](https://www.sweetscape.com/010editor/) |
 | [**hxd.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/hxd.vm) | HxD is a fast hex editor for inspecting and editing large files, raw disks, and RAM. [Link](https://mh-nexus.de/en/hxd) |
 | [imhex.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/imhex.vm) | ImHex is a hex editor with a custom pattern language, data inspector, disassembler, and file diffing capabilities [Link](https://github.com/WerWolv/ImHex) |
 
