@@ -90,7 +90,7 @@ The description must be short (max 175 characters) and not include version speci
 The description should start with the tool name and end with a `.`.
 
 ### authors
-Authors of the software comma separated.
+Authors of the installed tool(s) comma separated.
 
 ### dependencies
 `common.vm` should be included in the dependencies for every package. Specify the version if you require a minimum version (for example because the package uses a newly introduced function). For example, the following syntax requires `common.vm >= 0.0.0.20240607`:
