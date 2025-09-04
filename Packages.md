@@ -1,5 +1,6 @@
 This page documents the available VM packages sorted by category.
 The packages in the [FLARE-VM default configuration](https://raw.githubusercontent.com/mandiant/flare-vm/main/config.xml) are marked in bold.
+Note that packages installed as dependencies may not be marked in bold and still installed as part of the default configuration.
 
 > **Note:**
 > This page is [generated automatically](https://github.com/mandiant/VM-Packages/blob/main/.github/workflows/generate_package_wiki.yml).
