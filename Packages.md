@@ -199,6 +199,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**ida.plugin.hrtng.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hrtng.vm) | hrtng is an IDA Pro plugin with features such as decryption, automation, deobfuscation, patching, lib code recognition and pseudocode transformations. [Link](https://github.com/KasperskyLab/hrtng) |
 | [**ida.plugin.ifl.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.ifl.vm) | IFL (Interactive Functions List) is an IDAPython plugin for navigating function references and importing reports from tools like PE-sieve. [Link](https://github.com/hasherezade/ida_ifl) |
 | [ida.plugin.lighthouse.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.lighthouse.vm) | Lighthouse is an IDAPython plugin that explores code coverage, providing interactive controls to study execution maps. [Link](https://github.com/gaasedelen/lighthouse) |
+| [ida.plugin.sigmaker.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.sigmaker.vm) | Signature Maker is an IDA 9+ Pro plugin that generates signatures. [Link](https://github.com/A200K/IDA-Pro-SigMaker) |
 | [**ida.plugin.xray.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.xray.vm) | xray is an IDAPython plugin that filters and colorizes Hexrays decompiler output based on regular expressions to highlight interesting code patterns. [Link](https://github.com/patois/xray) |
 | [**ida.plugin.xrefer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.xrefer.vm) | XRefer is an IDAPython plugin that provides a custom navigation interface with path graphs and Gemini-powered descriptions to speed up analysis. [Link](https://github.com/mandiant/xrefer) |
 
@@ -327,18 +328,18 @@ Note that packages installed as dependencies may not be marked in bold and still
 
 | Package | Description |
 | ------- | ----------- |
-| [**7zip.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/7zip.vm) | 7-zip build with nsis script decompiling |
-| [**chrome.extensions.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/chrome.extensions.vm) | A package for multiple useful chrome extensions from the Chrome webstore. |
-| [**cmder.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/cmder.vm) | Metapackage for cmder |
-| [**cygwin.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/cygwin.vm) | Wrapper for cygwin and useful cygwin packages |
+| [**7zip.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/7zip.vm) | 7-zip with NSIS script decompiling that adds an `unzip infected` option to the right click menu. [Link](https://github.com/myfreeer/7z-build-nsis) |
+| [**chrome.extensions.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/chrome.extensions.vm) | Chrome extensions for popular crypto wallets and password managers to aid in the analysis of credential stealers. |
+| [**cmder.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/cmder.vm) | cmder is a console emulator. [Link](https://github.com/cmderdev/cmder) |
+| [**cygwin.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/cygwin.vm) | cygwin (Unix-like environment and command-line interface) and useful cygwin packages. [Link](https://www.cygwin.com) |
 | [dokan.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/dokan.vm) | Dokan simplifies Windows custom file system creation, similar to Linux's FUSE, without requiring device drivers. [Link](https://github.com/dokan-dev/dokany) |
-| [googlechrome.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/googlechrome.vm) | Chrome is a popular web browser. |
-| [**ipython.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ipython.vm) | A powerful interactive Python shell |
-| [**nasm.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/nasm.vm) | Netwide Assembler |
-| [**notepadplusplus.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadplusplus.vm) | Wrapper for Notepad++ |
-| [**notepadpp.plugin.compare.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadpp.plugin.compare.vm) | ComparePlus plugin for Notepad++ |
-| [**notepadpp.plugin.jstool.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadpp.plugin.jstool.vm) | A JavaScript (JSON) tool for Notepad++ (formerly JSMinNpp) |
-| [**notepadpp.plugin.xmltools.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadpp.plugin.xmltools.vm) | XML Tools plugin for Notepad++ |
+| [googlechrome.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/googlechrome.vm) | Google Chrome is a web browser with powerful DevTools. [Link](https://www.google.com/chrome) |
+| [**ipython.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ipython.vm) | IPython is an interactive Python shell. [Link](https://ipython.org) |
+| [**nasm.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/nasm.vm) | NASM (Netwide Assembler) is an assembler that supports multiple output formats. [Link](https://github.com/netwide-assembler/nasm) |
+| [**notepadplusplus.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadplusplus.vm) | Notepad++ is a powerful source code editor. [Link](https://github.com/notepad-plus-plus/notepad-plus-plus) |
+| [**notepadpp.plugin.compare.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadpp.plugin.compare.vm) | ComparePlus is a Notepad++ plugin to compare files. [Link](https://github.com/pnedev/comparePlus) |
+| [**notepadpp.plugin.jstool.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadpp.plugin.jstool.vm) | JSTool is a Notepad++ plugin to format JavaScript and JSON. [Link](https://github.com/sunjw/jstoolnpp) |
+| [**notepadpp.plugin.xmltools.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/notepadpp.plugin.xmltools.vm) | XMLTools is a Notepad++ plugin for editing XML. [Link](https://github.com/morbac/xmltools) |
 | [tor-browser.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/tor-browser.vm) | The Tor software protects you by bouncing your communications around a distributed network of relays run by volunteers all around the world. |
 | [**vcbuildtools.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/vcbuildtools.vm) | Metapackage that requires the dependencies visualstudio2017buildtools and visualstudio2017-workload-vctools |
 | [vcredist140.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/vcredist140.vm) | Metapackage for Python 3 to ensure all packages use the same Python version. |
