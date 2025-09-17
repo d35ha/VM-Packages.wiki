@@ -60,7 +60,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**x64dbg.plugin.ollydumpex.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/x64dbg.plugin.ollydumpex.vm) | Ollydumpex is process memory dumper for OllyDbg and Immunity Debugger. [Link](https://low-priority.appspot.com/ollydumpex/) |
 | [**x64dbg.plugin.scyllahide.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/x64dbg.plugin.scyllahide.vm) | ScyllaHide is an advanced open-source x64/x86 user mode Anti-Anti-Debug library. [Link](https://github.com/x64dbg/ScyllaHide) |
 | [**x64dbg.plugin.x64dbgpy.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/x64dbg.plugin.x64dbgpy.vm) | X64dbgpy is a a plugin to access the API of x64dbg using Python. [Link](https://github.com/x64dbg/x64dbgpy) |
-| [**x64dbg.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/x64dbg.vm) | X64dbg is an open-source x64/x32 debugger for Windows. [Link](https://sourceforge.net/projects/x64dbg/) |
+| [**x64dbg.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/x64dbg.vm) | An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. [Link](https://github.com/x64dbg/x64dbg) |
 
 
 ## Delphi
