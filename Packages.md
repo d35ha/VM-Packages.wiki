@@ -75,7 +75,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | Package | Description |
 | ------- | ----------- |
 | [**binaryninja.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/binaryninja.vm) | Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform. [Link](https://binary.ninja) |
-| [cutter.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/cutter.vm) | Cutter is a FOSS dissassembler/decompiler. [Link](https://github.com/rizinorg/cutter) |
+| [**cutter.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/cutter.vm) | Cutter is a FOSS dissassembler/decompiler. [Link](https://github.com/rizinorg/cutter) |
 | [**ghidra.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ghidra.vm) | Ghidra is a software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate in support of the Cybersecurity mission. [Link](https://www.nsa.gov/ghidra) |
 | [**idafree.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/idafree.vm) | IDA Free is the free version of IDA Pro, a powerful Interactive DisAssembler and debugger. [Link](https://hex-rays.com/ida-free) |
 | [idapro.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/idapro.vm) | IDA Pro 9 is an interactive DisAssembler and debugger. Requires `ida-pro_9*.exe` (optional `.hexlic`) from https://hex-rays.com/ida-pro in the Desktop. [Link](https://hex-rays.com/ida-pro) |
